@@ -1,0 +1,25 @@
+{
+  "name": "mastra-repro-auth-better-auth-oauth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mastra build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@better-auth/mcp": "1.7.31",
+    "@better-auth/oauth-provider": "1.7.31",
+    "@libsql/client": "0.18.0",
+    "@libsql/kysely-libsql": "0.4.1",
+    "@mastra/auth": "1.2.2",
+    "@mastra/auth-better-auth": "1.1.13",
+    "@mastra/core": "1.91.0",
+    "@mastra/mcp": "2.13.2",
+    "better-auth": "1.7.31",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "mastra": "1.44.1"
+  }
+}
